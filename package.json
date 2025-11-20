@@ -1,0 +1,21 @@
+{
+    "name": "tauri-chipmunk",
+    "description": "A modern GitHub Releases update server for Tauri apps.",
+    "type": "module",
+    "scripts": {
+        "dev": "wrangler dev",
+        "deploy": "wrangler deploy --minify",
+        "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+    },
+    "dependencies": {
+        "@octokit/types": "^16.0.0",
+        "hono": "^4.10.6",
+        "octokit": "^5.0.5",
+        "semver": "^7.7.3"
+    },
+    "devDependencies": {
+        "@types/semver": "^7.7.1",
+        "wrangler": "^4.4.0"
+    },
+    "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "tauri-chipmunk",
+    "main": "src/index.ts",
+    "compatibility_date": "2025-11-20",
+    "vars": {
+        "REPO_OWNER": "owner",
+        "REPO_NAME": "name",
+    },
+    "observability": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+    },
+}
