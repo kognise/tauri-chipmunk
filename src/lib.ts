@@ -67,6 +67,8 @@ export interface ProcessedRelease {
 export type Release = Endpoints['GET /repos/{owner}/{repo}/releases']['response']['data'][0]
 
 export function processRelease(release: Release): ProcessedRelease | null {
+    if (release.draft) return null
+    
     const version = semver.coerce(release.tag_name)
     if (!version) return null
 
