@@ -79,7 +79,7 @@ app.get('/', async (c) => {
                             }
 
                             a {
-                                color: oklch(0.64 0.21 252.47);
+                                color: oklch(0.6147 0.2195 252.47);
                                 text-decoration: none;
 
                                 &:hover {
