@@ -1,8 +1,8 @@
 # Tauri Chipmunk
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/kognise/tauri-chipmunk)
-
 A modern GitHub Releases update server for Tauri apps.
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/kognise/tauri-chipmunk)
 
 ## Endpoints
 

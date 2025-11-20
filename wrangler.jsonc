@@ -4,8 +4,8 @@
     "main": "src/index.ts",
     "compatibility_date": "2025-11-20",
     "vars": {
-        "REPO_OWNER": "owner",
-        "REPO_NAME": "name",
+        "REPO_OWNER": "",
+        "REPO_NAME": "",
     },
     "observability": {
         "enabled": true,
